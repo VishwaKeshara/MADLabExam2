@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">MadLab</string>
+
+    <string name="hello_user">Hello Keshara</string>
+    <string name="welcome_text">Welcome to VetLink</string>
+
+    <string name="search_hint">Search</string>
+
+    <string name="banner_title">PET SITTING\n50% OFF</string>
+    <string name="banner_subtitle">Happier Cats and Dogs</string>
+
+    <string name="services">Services</string>
+    <string name="centers">Centers</string>
+    <string name="checkups">Checkups</string>
+
+    <string name="map">Map</string>
+    <string name="availability">Availability</string>
+    <string name="vet">Vet</string>
+    <string name="booking">Booking</string>
+
+
+    <string name="onboard1_title">WELCOME TO VET LINK !</string>
+    <string name="onboard1_subtitle">Your trusted partner in smarter, simpler pet care. Book appointments, track health, and manage records - all in one place.</string>
+    <string name="onboard1_description">Book vets, track health, and manage your pet - all with VetLink.</string>
+    <string name="next_button">Next</string>
+
+</resources>
